@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TailwindCss Julce</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+    <main class="h-screen w-screen grid grid-cols-1 md:grid-cols-2 pt-3">
+        <!--Imagem Principal-->
+        <div class="row-span-5 md:flex justify-end hidden">
+            <img class="w-96" src="./img/insta-img.png">
+        </div>
+
+        <!-- Formulario -->
+        <div class="row-span-5 flex flex-col justify-center items-center grid-cols-1">
+            <form class="w-80 flex flex-col justify-center items-center border border-gray-300 rounded-sm px-10 py-4 gap-5">
+                <img class="w-52" src="./img/insta-logo.png">
+
+                <input class="bg-slate-100 h-9 w-full pl-3 border border-gray-300 rounded-sm" placeholder="Número de Telefone, E-mail">
+                <input class="bg-slate-100 h-9 w-full pl-3 border border-gray-300 rounded-sm"  placeholder="Senha">
+
+                <button class="bg-blue-400 w-full rounded-sm h-8 text-slate-50 hover:bg-blue-300 cursor-pointer">Entrar</button>
+
+                <a class="text-blue-800 font-bold cursor-pointer">Logar com o Facebook</a>
+                <a class="text-blue-800 text-sm cursor-pointer">Esqueci minha senha</a>
+            </form>
+
+            <div class="border border-gray-300 w-80 my-4 text-center py-4">
+                <p>Não tem conta? <a class="text-blue-400 font-bold" href="#" >Cadastrar-se</a></p>
+            </div>
+
+            <p>Baixe o Aplicativo</p>
+
+            <div class="flex gap-2 mt-2">
+                <img class="h-10" src="./img/apple.png">
+                <img class="h-10" src="./img/google.png">
+            </div>
+
+        </div>
+
+        <!-- Rodape-->
+
+        <footer class="row-span-1 col-span-2">
+            <ul class="flex flex-wrap gap-5 justify-center mt-6">
+                <li class="text-slate-800 text-sm">Meta</li>
+                <li class="text-slate-800 text-sm">About</li>
+                <li class="text-slate-800 text-sm">Blog</li>
+                <li class="text-slate-800 text-sm">Jobs</li> 
+                <li class="text-slate-800 text-sm">Help</li>
+                <li class="text-slate-800 text-sm">API</li>
+                <li class="text-slate-800 text-sm">Privacy</li>
+                <li class="text-slate-800 text-sm">Terms</li>
+                <li class="text-slate-800 text-sm">Locations</li>
+                <li class="text-slate-800 text-sm">Instagram Lite</li>
+                <li class="text-slate-800 text-sm">Threads</li>
+                <li class="text-slate-800 text-sm">Conctact</li>
+                <li class="text-slate-800 text-sm">Meta Verified</li>
+            </ul>
+
+            <ul  class="flex flex-wrap gap-5 justify-center mt-6">
+                <li class="text-slate-800">Português</li>
+                <li class="text-slate-800">2024 Instagram from Meta</li>
+            </ul>
+
+
+        </footer>
+
+    </main>
+
+
+</body>
+</html>
